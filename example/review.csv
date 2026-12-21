@@ -1,0 +1,6 @@
+﻿Status,File,Source,Vendor,Invoice,Date,Subtotal,Tax,Total,Reason
+Balanced,a.txt,Text,North Mill,N-42,2026-04-05,1000.00,180.00,1180.00,
+Review,b.txt,Text,North Mill,N-43,2026-04-05,1000.00,180.00,1181.00,Totals disagree
+Review,c.txt,Text,North Mill,N-44,2026-04-05,1000.00,180.00,1180.00,Duplicate in batch
+Review,d.txt,Text,North Mill,N-44,2026-04-05,1000.00,180.00,1180.00,Duplicate in batch
+Review,e.txt,Text,North Mill,N-45,2026-04-05,1000.00,,1180.00,Check Tax | Invalid Tax

@@ -1,0 +1,6 @@
+Vendor: North Mill
+Invoice: N-43
+Date: 2026-04-05
+Subtotal: 1000.00
+Tax: 180.00
+Total: 1181.00
